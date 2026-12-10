@@ -3,7 +3,7 @@
 :root {
     --background-color: #fff;
     --text-color: #fff;
-    --progress-bar-color: #37352F;
+    --progress-bar-color: #bcecf5;
     --progress-container-bg: #F0F0EF;
 }
 
@@ -11,7 +11,7 @@
     :root {
         --background-color: #191919;
         --text-color: #191919;
-        --progress-bar-color: #D4D4D4;
+        --progress-bar-color: #ffcfd2;
         --progress-container-bg: #2C2C2C;
     }
 }
