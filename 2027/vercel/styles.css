@@ -2,9 +2,10 @@
 
 :root {
     --background-color: #fff;
-    --text-color: #fff;
-    --progress-bar-color: #8fdbf3;
+    --text-color: #191919;
+    --progress-bar-color: #bcecf5;
     --progress-container-bg: #F0F0EF;
+    --border: 3px solid #8fdbf3;
 }
 
 @media (prefers-color-scheme: dark) {
