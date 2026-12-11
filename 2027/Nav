@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<!-- Auther: Shorouk Abdelaziz  https://shorouk.dev -->
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Socials</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+  <style>
+
+:root {
+    --background-color: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background-color: #191919;
+    }
+}
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+    }
+
+    .wrapper {
+      padding-top: 10px;
+      display: inline-flex;
+
+    }
+
+    .social {
+      background-color: #bcecf5;
+      width: 130px;
+      height: 35px;
+      border-radius: 25px;
+      display: grid;
+      place-items: center;
+    }
+
+    .icon {
+      font-size: 1.0em;
+    }
+
+    .Life:hover {
+      background-color: #fbf8cb;
+    }
+
+    .NY:hover {
+      background-color: #fde4ce;
+    }
+
+    .To-Do:hover {
+      background-color: #ffcfd2;
+    }
+
+    .Tracker:hover {
+      background-color: #f0c0e8;
+    }
+
+    .Study_hub:hover {
+      background-color: #cebaef;
+    }
+
+    .Budget:hover {
+      background-color: #a3c3f2;
+    }
+
+    .Dream_book:hover {
+      background-color: #8fdbf3;
+    }
+
+    .Note:hover {
+      background-color: #8eecf4;
+    }
+
+    .Travel:hover {
+      background-color: #98f5e2;
+    }
+
+    .Recipes:hover {
+      background-color: #bafbc1;
+    }
+
+    .Vita_OS:hover {
+      background-color: #fbf8cb;
+    }
+
+    .Archive:hover {
+      background-color: #fde4ce;
+    }
+
+    .social {
+      position: relative;
+      margin: 10px;
+      cursor: pointer;
+    }
+
+    .social:hover {
+      color: #000000;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <body>
+
+    <div class="wrapper">
+
+      <!-- Start blog Icon -->
+      <div id="Life" onclick="navigate(this.id)" class="social Life">
+        <span class="icon"><i class="fa-solid fa-dove" style="transform: rotate(-0deg);"></i> Life</span>
+      </div>
+      <!-- End blog Icon -->
+
+      <!-- Start email Icon -->
+      <div id="2027→2028" onclick="navigate(this.id)" class="social NY">
+        <span class="icon email"><i class="fa-solid fa-star" style="transform: rotate(-0deg);"></i> 2027→2028</span>
+      </div>
+      <!-- End email Icon -->
+
+      <!-- Start facebook Icon -->
+      <div id="To-Do" onclick="navigate(this.id)" class="social To-Do">
+        <span class="icon"><i class="fa-solid fa-circle-check"  style="transform: rotate(-0deg);"></i> To-Do</span>
+      </div>
+      <!-- End facebook Icon -->
+
+
+      <!-- Start instagram Icon -->
+      <div id="Tracker" onclick="navigate(this.id)" class="social Tracker">
+        <span class="icon"><i class="fa-solid fa-list-check"  style="transform: rotate(-0deg);"></i> Tracker</span>
+      </div>
+      <!-- End instagram Icon -->
+
+      <!-- Start linkedin Icon -->
+      <div id="Study_hub" onclick="navigate(this.id)" class="social Study_hub">
+        <span class="icon"><i class="fa-solid fa-book-bookmark"  style="transform: rotate(-0deg);"></i> Study_hub</span>
+      </div>
+      <!-- End linkedin Icon -->
+
+      <!-- Start twitter Icon -->
+      <div id="Budget" onclick="navigate(this.id)" class="social Budget">
+        <span class="icon"><i class="fa-solid fa-sack-dollar"  style="transform: rotate(-0deg);"></i> Budget</span>
+      </div>
+      <!-- End twitter Icon -->
+
+
+      <!-- Start reddit Icon -->
+      <div id="Dream_book" onclick="navigate(this.id)" class="social Dream_book">
+        <span class="icon"><i class="fa-solid fa-moon"  style="transform: rotate(-0deg);"></i> Dream_book</span>
+      </div>
+      <!-- End reddit Icon -->
+
+
+      <!-- Start tiktok Icon -->
+      <div id="Note" onclick="navigate(this.id)" class="social Note">
+        <span class="icon"><i class="fa-solid fa-comment"  style="transform: rotate(-0deg);"></i> Note</span>
+      </div>
+      <!-- End tiktok Icon -->
+
+      <!-- Start youtube Icon -->
+      <div id="Travel" onclick="navigate(this.id)" class="social Travel">
+        <span class="icon"><i class="fa-solid fa-location-dot"  style="transform: rotate(-0deg);"></i> Travel</span>
+      </div>
+      <!-- End youtube Icon -->
+
+      <!-- Start pinterest Icon -->
+      <div id="Recipes" onclick="navigate(this.id)" class="social Recipes">
+        <span class="icon"><i class="fa-solid fa-utensils"  style="transform: rotate(-0deg);"></i> Recipes</span>
+      </div>
+      <!-- End pinterest Icon -->
+
+      <!-- Start telegram Icon -->
+      <div id="Vita_OS" onclick="navigate(this.id)" class="social Vita_OS">
+        <span class="icon telegram"><i class="fa-solid fa-box"  style="transform: rotate(-0deg);"></i> Vita_OS</span>
+      </div>
+      <!-- End telegram Icon -->
+
+      <!-- Start pinterest Icon -->
+      <div id="Archive" onclick="navigate(this.id)" class="social Archive">
+        <span class="icon"><i class="fa-solid fa-file-zipper"  style="transform: rotate(-0deg);"></i> Archive</span>
+      </div>
+      <!-- End pinterest Icon -->
+
+    </div>
+
+
+
+
+    <script>
+      function navigate(id) {
+
+        //if you want the URL to open in the same window use '_parent'  instead of '_blank'
+
+        if (id === "Life")
+          window.open("https://app.notion.com/p/2d2f5587b75780ce825ed1695439188d", '_blank').focus(); //Add the url to your blog
+
+        else if (id === "2027→2028") {
+          window.open("https://app.notion.com/p/2027-2028-430f5587b75780ec9be9e5dddc8b57aa", '_blank').focus(); //Add your email after "mailto:""
+        }
+
+        else if (id === "To-Do") {
+          window.open("https://www.notion.so/To-Do-2026-2cbf5587b7578025a194c662d23176ea", '_blank').focus(); //Add the url to your facebook page or account
+        }
+        else if (id === "Tracker") {
+          window.open("https://www.notion.so/2b5f5587b75781a6aeddf41fd9038960", '_blank').focus(); //Add the url to your instagram account
+        }
+        else if (id === "Study_hub") {
+          window.open("https://www.notion.so/Study-hub-53f551727fad43c9982478149d943e61", '_blank').focus(); //Add the url to your pinterest account
+        }
+        else if (id === "Budget") {
+          window.open("https://app.notion.com/p/Simple-Budget-2027-42cf5587b75780fa8d59ca921ecb1f52", '_blank').focus(); //Add the url to your pinterest account
+        }
+        else if (id === "Dream_book") {
+          window.open("https://www.notion.so/large-color-5b70a2-rm-16bf5587b757807abe46c96195d7ae5d", '_blank').focus(); //Add the url to your reddit account
+        }
+        else if (id === "Note") {
+          window.open("https://www.notion.so/large-color-227b3f-rm-16bf5587b75780c1a4d7de3a72f78da9", '_blank').focus(); //Add the url to your tiktok account
+        }
+        else if (id === "Travel") {
+          window.open("https://www.notion.so/282f5587b757802ba033ed7e9f5ff6c3", '_blank').focus(); //Add the url to your youtube account
+        }
+        else if (id === "Recipes") {
+          window.open("https://www.notion.so/28af5587b75780ff87e3f1634986ab0c", '_blank').focus(); //Add the url to your pinterest account
+        }
+        else if (id === "Vita_OS") {
+          window.open("https://app.notion.com/p/OS-2b4f5587b75781cabbf8cfac7ae2cb47", '_blank').focus(); //Add the url to your telegram account
+        }
+        else if (id === "Archive") {
+          window.open("https://www.notion.so/Archive-00477a751dbd437bb9c2f8100804ad07", '_blank').focus(); //Add the url to your telegram account
+        }
+      }
+
+    </script>
+
+
+
+  </body>
+
+</html>
