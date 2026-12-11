@@ -9,20 +9,20 @@ const MIL_SECONDS_OF_DAY = 24 * 60 * 60 * 1000;
 // fadedColor 使用 rgba(161, 137, 181, 0.2), 将它转成 a 为 1 的值，即 RGBA(236, 231, 240, 1.00)，即 #ECE7F0
 const PROGRESS_CONFIG_MAP = {
   "year-progress": {
-    color: "#9f89b7",
-    fadedColor: "#ECE7F0",
+    color: "#0086c6",
+    fadedColor: "#dde6eb",
   },
   "month-progress": {
-    color: "#84a1bd",
-    fadedColor: "#E6ECF2",
+    color: "#6dc0d8",
+    fadedColor: "#e1eaed",
   },
   "week-progress": {
-    color: "#ef899f",
-    fadedColor: "#FDE8EC",
+    color: "#d48a97",
+    fadedColor: "#ede4e5",
   },
   "day-progress": {
-    color: "#f0a395",
-    fadedColor: "#FDEDEA",
+    color: "#e6dc55",
+    fadedColor: "#edecdf",
   },
 };
 
