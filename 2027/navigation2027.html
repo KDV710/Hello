@@ -64,40 +64,28 @@
       background-color: #fbf8cb;
     }
 
-    .To-Do:hover {
+    .Tracker:hover {
       background-color: #fde4ce;
     }
 
-    .Tracker:hover {
+    .Study_hub:hover {
       background-color: #ffcfd2;
     }
 
-    .Study_hub:hover {
+    .Budget:hover {
       background-color: #f0c0e8;
     }
 
-    .Budget:hover {
+    .Travel:hover {
       background-color: #cebaef;
     }
 
-    .Dream_book:hover {
+    .Recipes:hover {
       background-color: #a3c3f2;
     }
 
-    .Travel:hover {
-      background-color: #8fdbf3;
-    }
-
-    .Recipes:hover {
-      background-color: #8eecf4;
-    }
-
-    .Vita_OS:hover {
-      background-color: #98f5e2;
-    }
-
     .Archive:hover {
-      background-color: #bafbc1;
+      background-color: #98f5e2;
     }
 
     .social {
@@ -126,13 +114,6 @@
       </div>
       <!-- End email Icon -->
 
-      <!-- Start facebook Icon -->
-      <div id="To-Do" onclick="navigate(this.id)" class="social To-Do">
-        <span class="icon"><i class="fa-solid fa-circle-check"  style="transform: rotate(-0deg);"></i> To-Do</span>
-      </div>
-      <!-- End facebook Icon -->
-
-
       <!-- Start instagram Icon -->
       <div id="Tracker" onclick="navigate(this.id)" class="social Tracker">
         <span class="icon"><i class="fa-solid fa-list-check"  style="transform: rotate(-0deg);"></i> Tracker</span>
@@ -151,13 +132,6 @@
       </div>
       <!-- End twitter Icon -->
 
-
-      <!-- Start reddit Icon -->
-      <div id="Dream_book" onclick="navigate(this.id)" class="social Dream_book">
-        <span class="icon"><i class="fa-solid fa-moon"  style="transform: rotate(-0deg);"></i> Dream_book</span>
-      </div>
-      <!-- End reddit Icon -->
-
       <!-- Start youtube Icon -->
       <div id="Travel" onclick="navigate(this.id)" class="social Travel">
         <span class="icon"><i class="fa-solid fa-location-dot"  style="transform: rotate(-0deg);"></i> Travel</span>
@@ -169,12 +143,6 @@
         <span class="icon"><i class="fa-solid fa-utensils"  style="transform: rotate(-0deg);"></i> Recipes</span>
       </div>
       <!-- End pinterest Icon -->
-
-      <!-- Start telegram Icon -->
-      <div id="Vita_OS" onclick="navigate(this.id)" class="social Vita_OS">
-        <span class="icon telegram"><i class="fa-solid fa-box"  style="transform: rotate(-0deg);"></i> Vita_OS</span>
-      </div>
-      <!-- End telegram Icon -->
 
       <!-- Start pinterest Icon -->
       <div id="Archive" onclick="navigate(this.id)" class="social Archive">
@@ -196,9 +164,6 @@
           window.open("https://app.notion.com/p/2027-2028-430f5587b75780ec9be9e5dddc8b57aa", '_blank').focus(); //Add your email after "mailto:""
         }
 
-        else if (id === "To-Do") {
-          window.open("https://www.notion.so/To-Do-2026-2cbf5587b7578025a194c662d23176ea", '_blank').focus(); //Add the url to your facebook page or account
-        }
         else if (id === "Tracker") {
           window.open("https://www.notion.so/2b5f5587b75781a6aeddf41fd9038960", '_blank').focus(); //Add the url to your instagram account
         }
@@ -208,18 +173,14 @@
         else if (id === "Budget") {
           window.open("https://app.notion.com/p/Simple-Budget-2027-42cf5587b75780fa8d59ca921ecb1f52", '_blank').focus(); //Add the url to your pinterest account
         }
-        else if (id === "Dream_book") {
-          window.open("https://www.notion.so/large-color-5b70a2-rm-16bf5587b757807abe46c96195d7ae5d", '_blank').focus(); //Add the url to your reddit account
-        }
+
         else if (id === "Travel") {
           window.open("https://www.notion.so/282f5587b757802ba033ed7e9f5ff6c3", '_blank').focus(); //Add the url to your youtube account
         }
         else if (id === "Recipes") {
           window.open("https://www.notion.so/28af5587b75780ff87e3f1634986ab0c", '_blank').focus(); //Add the url to your pinterest account
         }
-        else if (id === "Vita_OS") {
-          window.open("https://app.notion.com/p/OS-2b4f5587b75781cabbf8cfac7ae2cb47", '_blank').focus(); //Add the url to your telegram account
-        }
+
         else if (id === "Archive") {
           window.open("https://www.notion.so/Archive-00477a751dbd437bb9c2f8100804ad07", '_blank').focus(); //Add the url to your telegram account
         }
